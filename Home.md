@@ -11,7 +11,7 @@ Adicionalmente cuenta con un visor que permite ver los avances del proceso de re
 
 Características
 
-    Lista los archivos .blend que el usuario ha guardado en su repositorio.
+    Lista los archivos .blend y .max que el usuario ha guardado en su repositorio.
     Elección del rango de frames a renderizar de un archivo.
     Nombre de escena con identificador único de fecha y hora.
 
@@ -19,11 +19,11 @@ Sistema Operativo
 
 Se ha realizado pruebas utilizando:
 
-    Ubuntu 14.04, 64 bits
+    Ubuntu 16.04, 64 bits
 
 Lenguajes de Desarrollo
 
 La aplicación está desarrollada con:
 
-    PHP 5.5.9
+    PHP 5.6
     Javascript
