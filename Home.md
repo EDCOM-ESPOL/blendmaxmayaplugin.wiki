@@ -7,6 +7,7 @@ Adicionalmente cuenta con un visor que permite ver los avances del proceso de re
     OwnCloud, es una herramienta que permite la sincronización entre el cliente y el servidor (ubicado en la nube).
     Afanasy, es una herramienta de control de procesamiento remoto, que se encarga de procesar diferentes frames (o partes de un frame) en varios ordenadores simultáneamente.
     Blender es un herramienta de 3D, dedicado especialmente al modelado, iluminación, renderizado, animación y creación de gráficos.
+    3D Studio Max easdaf lorem ipysinm
     OpenStack, proyecto de computación en la nube para proporcionar una infraestructura como servicio (IaaS).
 
 Características
