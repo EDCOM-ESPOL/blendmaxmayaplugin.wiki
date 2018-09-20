@@ -1,8 +1,8 @@
 # Introducción
 
-BlendMax Plugin es una aplicación que provee un software como servicio y permite la renderización en la nube (también conocido como "Render como servicio" o en inglés: "Render as a Service" - RaaS), a través de herramientas de código libre como son: OwnCloud 9.0.4 [[1](https://owncloud.org/)], Afanasy [[2](http://cgru.info/afanasy/afanasy)], Blender [[3](https://www.blender.org/)], 3D Studio Max[[4](https://latinoamerica.autodesk.com/)], Maya[[5](https://www.autodesk.com/products/maya/overview)] y OpenStack [[6](https://www.openstack.org/)].
+BlendMaxMaya Plugin es una aplicación que provee un software como servicio y permite la renderización en la nube (también conocido como "Render como servicio" o en inglés: "Render as a Service" - RaaS), a través de herramientas de código libre como son: OwnCloud 9.0.4 [[1](https://owncloud.org/)], Afanasy [[2](http://cgru.info/afanasy/afanasy)], Blender [[3](https://www.blender.org/)], 3D Studio Max[[4](https://latinoamerica.autodesk.com/)], Maya[[5](https://www.autodesk.com/products/maya/overview)] y OpenStack [[6](https://www.openstack.org/)].
 
-Adicionalmente cuenta con un visor que permite ver los avances del proceso de renderización a través de la nube, denominado [Mis Trabajos] (https://github.com/IvonneBurgos/mistrabajos/wiki).
+Adicionalmente cuenta con un visor que permite ver los avances del proceso de renderización a través de la nube, denominado [BlendMaxMayaPluginGui] (https://github.com/EDCOM-ESPOL/blendmaxmayaplugingui/wiki).
 
     OwnCloud, es una herramienta que permite la sincronización entre el cliente y el servidor (ubicado en la nube).
     Afanasy, es una herramienta de control de procesamiento remoto, que se encarga de procesar diferentes frames (o partes de un frame) en varios ordenadores simultáneamente.
