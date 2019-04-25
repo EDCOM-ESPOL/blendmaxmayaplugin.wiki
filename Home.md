@@ -27,3 +27,7 @@ La aplicación está desarrollada con:
 
     PHP 5.6
     Javascript
+
+
+NOTA: Trabajado extendido de https://github.com/IvonneBurgos/renderedcom/wiki
+
